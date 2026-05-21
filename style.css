@@ -1,0 +1,237 @@
+body {
+    margin: 0;
+    padding-left: 250px;
+    padding-right: 250px;
+    box-sizing: border-box; 
+    background-color: #f2efeb;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+a {
+    text-decoration: none;
+    color: #8c8c8c; 
+}
+
+.activo {
+    color: #000000;
+}
+
+.contenedor_superior {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start;
+    padding-top: 20px;
+}
+
+.datos_autor {
+    margin-top: -20px;
+}
+
+.nombre {
+    color: #000000;
+}
+
+.usuario {
+    margin-bottom: -10px;
+    margin-top: -10px;
+    color: #8c8c8c;
+}
+
+.negro, .blanco {
+    font-size: 11px;          
+    padding: 3px 8px;          
+    cursor: pointer;          
+    border: 1px solid #8c8c8c;  
+    font-weight: normal;     
+}
+
+.negro {
+    background-color: #000000;
+    color: #ffffff; 
+    border-right: none;
+}
+
+.blanco {
+    background-color: #ffffff;
+    color: #ccc;
+}
+
+.menu_vertical ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu_vertical li {
+    text-align: right; 
+    font-size: 40px;   
+    line-height: 1.1;  
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-end; 
+    margin-top: 80px;      
+    margin-bottom: 60px; 
+}
+
+.horizontal{
+    margin-top: -30px ;
+    border: 1px solid #8c8c8c;
+}
+
+.vertical{
+    margin-left: 690px ;
+    margin-top: -40px;
+    border-style: 1px solid #8c8c8c;
+}
+
+.encabezado_izquierdo {
+    text-align: left;
+}
+
+.titulo {
+    font-size: 80px;
+    margin: 0;
+    line-height: 0.9;
+}
+
+.subtitulo {
+    font-size: 30px;
+    color: #8c8c8c;  
+    margin-top: 10px;
+    margin-bottom: 0;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+p{
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.encabezado_derecho {
+    text-align: right; 
+    font-size: 14px;
+}
+
+.encabezado_derecho p {
+    margin: 4px 0;
+    color: #4a4a4a;
+}
+
+
+.contenedor_principal {
+    display: flex;
+    width: 100%;
+    margin-top: 40px;
+    justify-content: flex-end; 
+}
+
+.columna_contenido {
+    display: flex;
+    flex-direction: column;
+    margin-right: -180px;
+}
+
+
+.seccion_titulo_sobre {
+    color: #8c8c8c;
+    font-size: 14px;
+    margin-bottom: 15px;
+    margin-top: 0;
+}
+
+.sobre_mi_seccion {
+    margin-bottom: 60px;
+}
+
+.sobre_mi_seccion p {
+    margin: 0 0 4px 0; 
+    font-size: 15px;
+    line-height: 1.5;
+    color: #1a1a1a;
+}
+
+
+.seccion_titulo_datos {
+    color: #8c8c8c;
+    font-size: 10px;
+    margin-bottom: 15px; 
+    margin-top: 10px;
+}
+
+.seccion_titulo {
+    color: #8c8c8c;
+    font-size: 10px;
+    margin-bottom: 15px;
+    margin-top: 0px; 
+}
+
+.tabla_datos {
+    width: 100%;
+    border-collapse: collapse; 
+    margin-bottom: 80px;
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.tabla_datos td {
+    width: 50%;                 
+    padding-top: 25px;          
+    padding-bottom: 20px;       
+    padding-left: 0px;          
+    padding-right: 15px;        
+    border-top: 1px solid #8c8c8c; 
+    vertical-align: top;
+}
+
+td.celda_derecha {
+    border-left: 1px solid #8c8c8c;
+    padding-left: 25px;         
+    padding-right: 0px;
+}
+
+.tabla_datos p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #1a1a1a;
+}
+
+.link_contacto {
+    color: #000000;
+    font-size: 15px;
+}
+
+.contenedor_datos {
+    margin-right: 200px;
+}
+
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: none; 
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+    color: #8c8c8c;
+}
